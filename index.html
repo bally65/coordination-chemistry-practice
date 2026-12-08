@@ -1,0 +1,2063 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>配位練習室｜一次只想一步</title><style>
+:root{--ink:#183d3c;--muted:#5d7270;--bg:#f3f5ef;--line:#d5dfd6;--green:#155d4b;--pale:#e4eee4;--gold:#c1da5f}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;font-size:16px;line-height:1.65}button,select{font:inherit;color:inherit}button{cursor:pointer}button,select,summary{touch-action:manipulation}button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #a36518;outline-offset:4px}button:disabled{cursor:default}.wrap{max-width:1160px;margin:auto;padding:32px 28px}header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}.brand{font-size:23px;font-weight:800;letter-spacing:.05em}.brand span{font-size:11px;font-weight:500;color:var(--muted);display:block;letter-spacing:.12em}.tag{flex-shrink:0;font-size:13px;padding:6px 13px;border:1px solid var(--line);border-radius:30px}.layout{display:grid;grid-template-columns:248px minmax(0,1fr);gap:28px}main,aside{min-width:0}aside{border-right:1px solid var(--line);padding-right:24px}.eyebrow{font-size:12px;font-weight:750;letter-spacing:.12em;color:var(--muted)}h1{font-size:30px;line-height:1.4;margin:10px 0 12px}h2{font-size:21px;margin:0}p{margin:8px 0}.subtle{color:var(--muted);font-size:13px}.total{font-size:30px;font-weight:750}.total small{font-size:13px;font-weight:400}progress{width:100%;height:8px;accent-color:var(--green)}.skills{display:grid;gap:7px;margin-top:16px}.skill{background:transparent;border:1px solid transparent;text-align:left;padding:10px 12px;border-radius:12px;font-size:14px;display:flex;justify-content:space-between;align-items:center}.skill:hover{background:#e8ede5}.skill.active{background:var(--green);color:white}.skill .count{font-size:11px;opacity:.85}.skill small{display:block;font-size:11px;opacity:.8}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}select,.soft{border:1px solid var(--line);background:#fff;padding:8px 12px;border-radius:10px}.mode.active{background:var(--ink);color:white;border-color:var(--ink)}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 10px 30px #23462d06;min-height:460px}.meta{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--muted)}.dot{display:inline-block;width:7px;height:7px;background:var(--green);border-radius:100%;margin-right:8px}.prompt{font-size:25px;line-height:1.55;letter-spacing:.01em;margin:22px 0}.choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 18px}.choice{background:#fafbf7;text-align:left;border:1px solid var(--line);border-radius:12px;padding:16px;min-height:72px;display:flex;align-items:center;gap:14px}.choice:hover:not(:disabled){border-color:var(--green);background:#edf3e8}.key{font-size:12px;border:1px solid var(--line);border-radius:6px;min-width:25px;text-align:center;flex-shrink:0}.choice.correct{border:2px solid #23705a;background:#e7f3eb}.choice.wrong{border:2px solid #ae4a32;background:#fff0e9}.mark{margin-left:auto;font-size:12px;font-weight:700}.actions{display:flex;justify-content:space-between;gap:10px;align-items:center}.linkbtn{background:transparent;border:0;color:var(--green);padding:8px 0;text-decoration:underline;text-underline-offset:4px}.primary{background:var(--green);border:0;border-radius:10px;color:white;padding:11px 23px;font-weight:700}.primary:disabled{opacity:.4}.hint{padding:12px 15px;background:#f6f7e9;border-left:3px solid #b6c979;font-size:14px;margin-top:14px}.feedback{margin:16px 0;padding:13px 16px;border-radius:10px;background:var(--pale);font-size:15px;overflow-wrap:anywhere}.feedback.bad{background:#fff0e9}.feedback strong{display:block;font-size:14px}.formula{margin:20px 0;border:1px solid var(--line);border-radius:14px;padding:14px 18px}.formula summary,details summary{cursor:pointer}.formula-grid{display:grid;gap:8px;margin-top:13px;font-size:14px}.formula-grid span{color:var(--muted);font-size:12px;margin-right:10px}.foot{margin-top:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}kbd{font:inherit;background:#e7ece3;padding:1px 5px;border-radius:4px}details.notes{margin-top:25px;font-size:13px;color:var(--muted)}a{color:var(--green)}.diagram{display:grid;gap:16px;background:#f6f8f2;border-radius:12px;padding:16px;width:max-content;max-width:100%;font-size:13px}.row{display:flex;gap:8px;align-items:center}.row label{width:62px}.orb{display:inline-flex;align-items:center;justify-content:center;width:39px;height:32px;border-bottom:2px solid var(--green);font-size:21px;font-family:system-ui}.hidden,[hidden]{display:none!important}.empty{text-align:center;padding:42px 15px}.empty h2{font-size:27px;margin:20px 0 12px}.empty button{margin-top:20px}.status{font-size:12px;color:var(--muted)}.reset{margin-top:18px;font-size:12px}#reset-confirm{background:#fff0e9;padding:12px;border-radius:12px;margin-top:10px}.mobile-title{display:none}@media(max-width:760px){.wrap{padding:20px 16px}.layout{grid-template-columns:1fr;gap:16px}header{margin-bottom:20px}.brand{font-size:20px}aside{border:0;padding:0}aside>.eyebrow,aside>.total,aside>progress,aside>.subtle{display:none}.skills{display:flex;overflow-x:auto;gap:6px;margin:0;padding-bottom:7px}.skill{flex:0 0 auto;padding:8px 12px;border:1px solid var(--line)}.skill .count{margin-left:10px}.skill small{display:none}.card{padding:22px 18px;min-height:440px}.prompt{font-size:22px}.choices{gap:9px}.choice{padding:12px 10px;font-size:15px}.tag{font-size:11px}h1{font-size:25px}.toolbar{gap:6px}.toolbar>*{font-size:13px}.mobile-title{display:block}}@media(max-width:400px){.choices{grid-template-columns:1fr}.choice{min-height:54px}.prompt{font-size:21px}}@media(prefers-reduced-motion:no-preference){.choice{transition:background .12s,border-color .12s}}
+</style></head><body><div class="wrap"><header><div class="brand">配位練習室<span>COORDINATION · ONE STEP AT A TIME</span></div><div class="tag">離線可用 · 不限時</div></header><div class="layout"><aside aria-label="技能選擇"><div class="eyebrow">你的練習進度</div><div class="total" id="overall"></div><progress id="overallbar" value="0" max="86" aria-label="獨立答對題數"></progress><p class="subtle">每題不看提示答對，才計入進度。</p><nav class="skills" id="skills"></nav></aside><main><div class="eyebrow">不用一次記住全部</div><h1>一次，只想一步。</h1><p class="subtle" style="margin-bottom:20px">選一個答案，就能看到下一步怎麼算。</p><div class="toolbar"><button class="soft mode active" id="learn">技能練習</button><button class="soft mode" id="review">錯題重練 <span id="wrongcount">0</span></button><label><span class="hidden">題目難度</span><select id="tier" aria-label="題目難度"><option value="0">所有難度 · 由淺入深</option><option value="1">入門 · 看一個步驟</option><option value="2">熟練 · 連接兩步</option><option value="3">應用 · 回到考卷</option></select></label><label><span class="hidden">考卷大題</span><select id="exam" aria-label="考卷大題"><option value="0">所有大題</option><option value="1">第 1 題 · AOM</option><option value="2">第 2 題 · 磁矩 / LFSE</option><option value="3">第 3 題 · 反推金屬</option><option value="4">第 4 題 · JT</option><option value="5">第 5 題 · 分裂能</option><option value="6">第 6 題 · 解釋原因</option></select></label></div><section class="card" id="card" aria-label="練習題"><div id="question"><div class="meta"><span id="skillmeta"></span><span id="position"></span></div><h2 id="prompt" class="prompt" tabindex="-1"></h2><p id="given" class="subtle" hidden></p><div id="diagram" class="diagram" hidden></div><div class="choices" id="choices"></div><div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div><div class="actions"><button class="linkbtn" id="hintbutton" aria-expanded="false" aria-controls="hint">看一點提示 <kbd>H</kbd></button><button class="primary" id="next" disabled>下一題 →</button></div><div class="hint" id="hint" hidden></div></div><div id="empty" class="empty" hidden><div class="eyebrow">練習小結</div><h2 id="emptytitle" tabindex="-1"></h2><p id="emptytext" class="subtle"></p><button id="again" class="primary">再練一次</button><button id="all" class="soft">回到全部題目</button></div></section><details class="formula"><summary>只保留三條公式 <span class="subtle">· 需要時再打開</span></summary><div class="formula-grid"><div><span>01</span>氧化數 ＝ 總電荷 − 配體總電荷</div><div><span>02</span>d 電子數 ＝ 族數 − 氧化數</div><div><span>03</span>磁矩 μ ＝ √[n × (n + 2)] μB（n 是未成對電子數）</div></div></details><div class="foot"><span><kbd>1</kbd>–<kbd>4</kbd> 選答案 · <kbd>H</kbd> 提示 · <kbd>N</kbd> 下一題 · Tab / Enter 操作</span><span id="save-status">進度儲存在這個瀏覽器</span></div><p class="subtle"><a href="index.html" download="配位化學練習室.html">下載單檔 HTML，離線練習</a></p><details class="notes"><summary>題庫範圍、假設與查核來源</summary><p>86 題，涵蓋配位化學十種工具與六大主題。可先選「全部技能」再用大題篩選；所有關卡皆可直接選，不鎖關。每技能：尚未開始 → 練習中 → 已過半 → 本輪掌握（全部題目曾不看提示答對）。這是練習紀錄，不是長期記憶測驗。</p><p>答錯會加入錯題；重練後不看提示答對才移除。看提示後答對算「提示完成」，暫不增加獨立答對進度。答錯會撤回該題已掌握標記；不扣分、不計時。每輪題目由淺入深，選項隨機排序。</p><p>採理想配位場模型。LFSE 用相對重心的帶正負能量，不含成對能；磁矩是 spin-only 理論值，非實測保證。高低自旋比較主要限八面體 d4–d7。JT 的「無一階」不表示絕對不會變形。Au、Ag 等依試題作形式電子計數。</p><p>AOM 忽略 δ 作用等修正，能量單位均為教學假設；雙三角錐 B 固定在 +z，反式錯合物 Br 固定在 ±z。係數加總是此指定構型的結果，不能直接套用順式或任意角度。第 3 題只靠磁矩不保證唯一金屬；本題庫明列形式多解，不把 Tc、Nb 寫成無條件唯一答案，也不宣稱所有候選均穩定存在。</p><p>核對來源（需連網開啟；遊戲本身不需網路）：<a href="https://wiki.aalto.fi/spaces/SSC/pages/165125988/Crystal+field+theory+and+Ligand+field+theory" target="_blank" rel="noopener">Aalto：配位場與 JT</a>；<a href="https://www.chem.tamu.edu/rgroup/hughbanks/courses/673/lecturenotes/notes-9_689.pdf" target="_blank" rel="noopener">Texas A&amp;M：角重疊係數</a>；<a href="https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Principles_of_Inorganic_Chemistry_II_(Nocera)/01%3A_Chapters/1.14%3A_Angular_Overlap_Method_and_M-L_Diatomics" target="_blank" rel="noopener">Nocera / MIT 課程：AOM</a>。</p><p>直接開啟檔案即可。瀏覽器若禁止本機儲存，仍可玩，但關閉後進度可能不保留；移動檔案或換瀏覽器也可能視為另一份紀錄。</p></details><button class="linkbtn reset" id="reset">清除練習紀錄</button><div id="reset-confirm" hidden><p>要清除所有進度與錯題嗎？</p><button class="soft" id="cancel-reset">保留紀錄</button> <button class="soft" id="confirm-reset">確認清除</button></div></main></div></div>
+<script id="bank" type="application/json">[
+  {
+    "id": "q001",
+    "skill": 0,
+    "tier": 1,
+    "prompt": "[Au(NH₃)₆]，總電荷 +2；每個配體電荷 0。金屬氧化數？",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "feedback": "2 − 6 × (0) = +2",
+    "hint": "總電荷減去所有配體的電荷。",
+    "exam": 2,
+    "check": {
+      "kind": "charge",
+      "total": 2,
+      "n": 6,
+      "c": 0
+    }
+  },
+  {
+    "id": "q002",
+    "skill": 1,
+    "tier": 1,
+    "prompt": "金屬第 11 族，氧化數 +2。有幾個 d 電子？",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "11"
+    ],
+    "answer": "9",
+    "feedback": "11 − 2 = 9",
+    "hint": "族數減去氧化數。",
+    "exam": 2,
+    "check": {
+      "kind": "d",
+      "g": 11,
+      "ox": 2
+    }
+  },
+  {
+    "id": "q003",
+    "skill": 0,
+    "tier": 1,
+    "prompt": "[Cr(H₂O)₆]，總電荷 +2；每個配體電荷 0。金屬氧化數？",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "feedback": "2 − 6 × (0) = +2",
+    "hint": "總電荷減去所有配體的電荷。",
+    "exam": 2,
+    "check": {
+      "kind": "charge",
+      "total": 2,
+      "n": 6,
+      "c": 0
+    }
+  },
+  {
+    "id": "q004",
+    "skill": 1,
+    "tier": 1,
+    "prompt": "金屬第 6 族，氧化數 +2。有幾個 d 電子？",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": "4",
+    "feedback": "6 − 2 = 4",
+    "hint": "族數減去氧化數。",
+    "exam": 2,
+    "check": {
+      "kind": "d",
+      "g": 6,
+      "ox": 2
+    }
+  },
+  {
+    "id": "q005",
+    "skill": 0,
+    "tier": 1,
+    "prompt": "[Os(CN)₆]，總電荷 -4；每個配體電荷 -1。金屬氧化數？",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "feedback": "-4 − 6 × (-1) = +2",
+    "hint": "總電荷減去所有配體的電荷。",
+    "exam": 2,
+    "check": {
+      "kind": "charge",
+      "total": -4,
+      "n": 6,
+      "c": -1
+    }
+  },
+  {
+    "id": "q006",
+    "skill": 1,
+    "tier": 1,
+    "prompt": "金屬第 8 族，氧化數 +2。有幾個 d 電子？",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "answer": "6",
+    "feedback": "8 − 2 = 6",
+    "hint": "族數減去氧化數。",
+    "exam": 2,
+    "check": {
+      "kind": "d",
+      "g": 8,
+      "ox": 2
+    }
+  },
+  {
+    "id": "q007",
+    "skill": 0,
+    "tier": 1,
+    "prompt": "[Fe(CN)₆]，總電荷 -3；每個配體電荷 -1。金屬氧化數？",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": "3",
+    "feedback": "-3 − 6 × (-1) = +3",
+    "hint": "總電荷減去所有配體的電荷。",
+    "exam": 2,
+    "check": {
+      "kind": "charge",
+      "total": -3,
+      "n": 6,
+      "c": -1
+    }
+  },
+  {
+    "id": "q008",
+    "skill": 1,
+    "tier": 1,
+    "prompt": "金屬第 8 族，氧化數 +3。有幾個 d 電子？",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "answer": "5",
+    "feedback": "8 − 3 = 5",
+    "hint": "族數減去氧化數。",
+    "exam": 2,
+    "check": {
+      "kind": "d",
+      "g": 8,
+      "ox": 3
+    }
+  },
+  {
+    "id": "q009",
+    "skill": 0,
+    "tier": 1,
+    "prompt": "[WCl₆]，總電荷 -3；每個配體電荷 -1。金屬氧化數？",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": "3",
+    "feedback": "-3 − 6 × (-1) = +3",
+    "hint": "總電荷減去所有配體的電荷。",
+    "exam": 2,
+    "check": {
+      "kind": "charge",
+      "total": -3,
+      "n": 6,
+      "c": -1
+    }
+  },
+  {
+    "id": "q010",
+    "skill": 1,
+    "tier": 1,
+    "prompt": "金屬第 6 族，氧化數 +3。有幾個 d 電子？",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": "3",
+    "feedback": "6 − 3 = 3",
+    "hint": "族數減去氧化數。",
+    "exam": 2,
+    "check": {
+      "kind": "d",
+      "g": 6,
+      "ox": 3
+    }
+  },
+  {
+    "id": "q011",
+    "skill": 0,
+    "tier": 1,
+    "prompt": "[NiF₆]，總電荷 -4；每個配體電荷 -1。金屬氧化數？",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "feedback": "-4 − 6 × (-1) = +2",
+    "hint": "總電荷減去所有配體的電荷。",
+    "exam": 6,
+    "check": {
+      "kind": "charge",
+      "total": -4,
+      "n": 6,
+      "c": -1
+    }
+  },
+  {
+    "id": "q012",
+    "skill": 1,
+    "tier": 1,
+    "prompt": "金屬第 10 族，氧化數 +2。有幾個 d 電子？",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "answer": "8",
+    "feedback": "10 − 2 = 8",
+    "hint": "族數減去氧化數。",
+    "exam": 2,
+    "check": {
+      "kind": "d",
+      "g": 10,
+      "ox": 2
+    }
+  },
+  {
+    "id": "q013",
+    "skill": 0,
+    "tier": 1,
+    "prompt": "[CuF₆]，總電荷 -4；每個配體電荷 -1。金屬氧化數？",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "feedback": "-4 − 6 × (-1) = +2",
+    "hint": "總電荷減去所有配體的電荷。",
+    "exam": 6,
+    "check": {
+      "kind": "charge",
+      "total": -4,
+      "n": 6,
+      "c": -1
+    }
+  },
+  {
+    "id": "q014",
+    "skill": 1,
+    "tier": 1,
+    "prompt": "金屬第 11 族，氧化數 +2。有幾個 d 電子？",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "11"
+    ],
+    "answer": "9",
+    "feedback": "11 − 2 = 9",
+    "hint": "族數減去氧化數。",
+    "exam": 2,
+    "check": {
+      "kind": "d",
+      "g": 11,
+      "ox": 2
+    }
+  },
+  {
+    "id": "q015",
+    "skill": 2,
+    "tier": 1,
+    "prompt": "理想八面體：哪一組在低能階？",
+    "options": [
+      "t₂g（3 格）",
+      "e_g（2 格）",
+      "五格同高",
+      "e（2 格）"
+    ],
+    "answer": "t₂g（3 格）",
+    "feedback": "t₂g：−0.4Δₒ < e_g：+0.6Δₒ",
+    "hint": "八面體：上二、下三。",
+    "exam": 2
+  },
+  {
+    "id": "q016",
+    "skill": 2,
+    "tier": 1,
+    "prompt": "理想四面體：哪一組在低能階？",
+    "options": [
+      "e（2 格）",
+      "t₂（3 格）",
+      "t₂g（3 格）",
+      "五格同高"
+    ],
+    "answer": "e（2 格）",
+    "feedback": "e：−0.6Δₜ < t₂：+0.4Δₜ",
+    "hint": "四面體：上三、下二；不加 g。",
+    "exam": 3
+  },
+  {
+    "id": "q017",
+    "skill": 2,
+    "tier": 2,
+    "prompt": "八面體下層 −40、上層 +60。分裂能是多少？",
+    "options": [
+      "100",
+      "20",
+      "−100",
+      "60"
+    ],
+    "answer": "100",
+    "feedback": "60 − (−40) = 100",
+    "hint": "上層減去下層；同一能量單位。",
+    "exam": 5,
+    "check": {
+      "kind": "arithmetic",
+      "value": 100
+    }
+  },
+  {
+    "id": "q018",
+    "skill": 2,
+    "tier": 2,
+    "prompt": "八面體的 e_g 是哪兩個軌域？",
+    "options": [
+      "dz²、dx²−y²",
+      "dxy、dxz",
+      "dxz、dyz",
+      "dxy、dyz"
+    ],
+    "answer": "dz²、dx²−y²",
+    "feedback": "e_g = dz² + dx²−y²（共 2 格）",
+    "hint": "這兩個軌域朝向座標軸。",
+    "exam": 2
+  },
+  {
+    "id": "q019",
+    "skill": 3,
+    "tier": 1,
+    "prompt": "八面體 d4：分裂能 200，成對能 300。選哪種？",
+    "options": [
+      "高自旋",
+      "低自旋",
+      "一定沒有單電子",
+      "無法比較"
+    ],
+    "answer": "高自旋",
+    "feedback": "200 < 300 → 高自旋",
+    "hint": "分裂能較大：先在下層成對。",
+    "exam": 5,
+    "check": {
+      "kind": "spin",
+      "delta": 200,
+      "p": 300
+    }
+  },
+  {
+    "id": "q020",
+    "skill": 3,
+    "tier": 1,
+    "prompt": "八面體 d5：分裂能 400，成對能 300。選哪種？",
+    "options": [
+      "低自旋",
+      "高自旋",
+      "一定沒有單電子",
+      "無法比較"
+    ],
+    "answer": "低自旋",
+    "feedback": "400 > 300 → 低自旋",
+    "hint": "分裂能較大：先在下層成對。",
+    "exam": 5,
+    "check": {
+      "kind": "spin",
+      "delta": 400,
+      "p": 300
+    }
+  },
+  {
+    "id": "q021",
+    "skill": 3,
+    "tier": 1,
+    "prompt": "八面體 d6：分裂能 380，成對能 300。選哪種？",
+    "options": [
+      "低自旋",
+      "高自旋",
+      "一定沒有單電子",
+      "無法比較"
+    ],
+    "answer": "低自旋",
+    "feedback": "380 > 300 → 低自旋",
+    "hint": "分裂能較大：先在下層成對。",
+    "exam": 5,
+    "check": {
+      "kind": "spin",
+      "delta": 380,
+      "p": 300
+    }
+  },
+  {
+    "id": "q022",
+    "skill": 3,
+    "tier": 1,
+    "prompt": "八面體 d7：分裂能 220，成對能 300。選哪種？",
+    "options": [
+      "高自旋",
+      "低自旋",
+      "一定沒有單電子",
+      "無法比較"
+    ],
+    "answer": "高自旋",
+    "feedback": "220 < 300 → 高自旋",
+    "hint": "分裂能較大：先在下層成對。",
+    "exam": 5,
+    "check": {
+      "kind": "spin",
+      "delta": 220,
+      "p": 300
+    }
+  },
+  {
+    "id": "q023",
+    "skill": 3,
+    "tier": 2,
+    "prompt": "同一金屬、價態與八面體構型，通常誰的場較強？",
+    "options": [
+      "CN⁻",
+      "Cl⁻",
+      "Br⁻",
+      "I⁻"
+    ],
+    "answer": "CN⁻",
+    "feedback": "CN⁻ > Cl⁻ > Br⁻ > I⁻",
+    "hint": "此題比較配體場強，不是電荷大小。",
+    "exam": 5
+  },
+  {
+    "id": "q024",
+    "skill": 3,
+    "tier": 2,
+    "prompt": "四面體錯合物通常採哪種排列？",
+    "options": [
+      "高自旋",
+      "低自旋",
+      "所有電子成對",
+      "沒有 d 電子"
+    ],
+    "answer": "高自旋",
+    "feedback": "分裂較小 → 通常高自旋",
+    "hint": "通常如此，不是對所有錯合物的絕對定律。",
+    "exam": 3
+  },
+  {
+    "id": "q025",
+    "skill": 4,
+    "tier": 1,
+    "prompt": "八面體 d4，高自旋。圖中有幾個未成對電子？",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": "4",
+    "feedback": "1 + 1 + 1 + 1 + 0 = 4",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "q026",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 3 個、上層 1 個。LFSE？",
+    "options": [
+      "-0.6Δₒ",
+      "-2.4Δₒ",
+      "-2.0Δₒ",
+      "-1.8Δₒ"
+    ],
+    "answer": "-0.6Δₒ",
+    "feedback": "3 × (−0.4) + 1 × 0.6 = -0.6Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 3,
+      "hi": 1,
+      "value": -0.6
+    }
+  },
+  {
+    "id": "q027",
+    "skill": 4,
+    "tier": 1,
+    "prompt": "八面體 d4，低自旋。圖中有幾個未成對電子？",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "feedback": "0 + 1 + 1 + 0 + 0 = 2",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      2,
+      1,
+      1,
+      0,
+      0
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        2,
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "q028",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 4 個、上層 0 個。LFSE？",
+    "options": [
+      "-1.6Δₒ",
+      "-2.4Δₒ",
+      "-2.0Δₒ",
+      "-1.8Δₒ"
+    ],
+    "answer": "-1.6Δₒ",
+    "feedback": "4 × (−0.4) + 0 × 0.6 = -1.6Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      2,
+      1,
+      1,
+      0,
+      0
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 4,
+      "hi": 0,
+      "value": -1.6
+    }
+  },
+  {
+    "id": "q029",
+    "skill": 4,
+    "tier": 1,
+    "prompt": "八面體 d5，高自旋。圖中有幾個未成對電子？",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "answer": "5",
+    "feedback": "1 + 1 + 1 + 1 + 1 = 5",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "q030",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 3 個、上層 2 個。LFSE？",
+    "options": [
+      "0Δₒ",
+      "-2.4Δₒ",
+      "-2.0Δₒ",
+      "-1.8Δₒ"
+    ],
+    "answer": "0Δₒ",
+    "feedback": "3 × (−0.4) + 2 × 0.6 = -0.0Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 3,
+      "hi": 2,
+      "value": -0.0
+    }
+  },
+  {
+    "id": "q031",
+    "skill": 4,
+    "tier": 1,
+    "prompt": "八面體 d5，低自旋。圖中有幾個未成對電子？",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "1",
+    "feedback": "0 + 0 + 1 + 0 + 0 = 1",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      1,
+      0,
+      0
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        2,
+        2,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "q032",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 5 個、上層 0 個。LFSE？",
+    "options": [
+      "-2.0Δₒ",
+      "-2.4Δₒ",
+      "-1.8Δₒ",
+      "-1.2Δₒ"
+    ],
+    "answer": "-2.0Δₒ",
+    "feedback": "5 × (−0.4) + 0 × 0.6 = -2.0Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      1,
+      0,
+      0
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 5,
+      "hi": 0,
+      "value": -2.0
+    }
+  },
+  {
+    "id": "q033",
+    "skill": 4,
+    "tier": 1,
+    "prompt": "八面體 d6，高自旋。圖中有幾個未成對電子？",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": "4",
+    "feedback": "0 + 1 + 1 + 1 + 1 = 4",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "q034",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 4 個、上層 2 個。LFSE？",
+    "options": [
+      "-0.4Δₒ",
+      "-2.4Δₒ",
+      "-2.0Δₒ",
+      "-1.8Δₒ"
+    ],
+    "answer": "-0.4Δₒ",
+    "feedback": "4 × (−0.4) + 2 × 0.6 = -0.4Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 4,
+      "hi": 2,
+      "value": -0.4
+    }
+  },
+  {
+    "id": "q035",
+    "skill": 4,
+    "tier": 1,
+    "prompt": "八面體 d6，低自旋。圖中有幾個未成對電子？",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "2"
+    ],
+    "answer": "0",
+    "feedback": "0 + 0 + 0 + 0 + 0 = 0",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      2,
+      0,
+      0
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        2,
+        2,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "q036",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 6 個、上層 0 個。LFSE？",
+    "options": [
+      "-2.4Δₒ",
+      "-2.0Δₒ",
+      "-1.8Δₒ",
+      "-1.2Δₒ"
+    ],
+    "answer": "-2.4Δₒ",
+    "feedback": "6 × (−0.4) + 0 × 0.6 = -2.4Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      2,
+      0,
+      0
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 6,
+      "hi": 0,
+      "value": -2.4
+    }
+  },
+  {
+    "id": "q037",
+    "skill": 4,
+    "tier": 2,
+    "prompt": "八面體 d7，高自旋。圖中有幾個未成對電子？",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": "3",
+    "feedback": "0 + 0 + 1 + 1 + 1 = 3",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "q038",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 5 個、上層 2 個。LFSE？",
+    "options": [
+      "-0.8Δₒ",
+      "-2.4Δₒ",
+      "-2.0Δₒ",
+      "-1.8Δₒ"
+    ],
+    "answer": "-0.8Δₒ",
+    "feedback": "5 × (−0.4) + 2 × 0.6 = -0.8Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 5,
+      "hi": 2,
+      "value": -0.8
+    }
+  },
+  {
+    "id": "q039",
+    "skill": 4,
+    "tier": 2,
+    "prompt": "八面體 d7，低自旋。圖中有幾個未成對電子？",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "1",
+    "feedback": "0 + 0 + 0 + 1 + 0 = 1",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      2,
+      1,
+      0
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        2,
+        2,
+        2,
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "id": "q040",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 6 個、上層 1 個。LFSE？",
+    "options": [
+      "-1.8Δₒ",
+      "-2.4Δₒ",
+      "-2.0Δₒ",
+      "-1.2Δₒ"
+    ],
+    "answer": "-1.8Δₒ",
+    "feedback": "6 × (−0.4) + 1 × 0.6 = -1.8Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      2,
+      1,
+      0
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 6,
+      "hi": 1,
+      "value": -1.8
+    }
+  },
+  {
+    "id": "q041",
+    "skill": 4,
+    "tier": 2,
+    "prompt": "八面體 d8，固定排列。圖中有幾個未成對電子？",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "feedback": "0 + 0 + 0 + 1 + 1 = 2",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "q042",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 6 個、上層 2 個。LFSE？",
+    "options": [
+      "-1.2Δₒ",
+      "-2.4Δₒ",
+      "-2.0Δₒ",
+      "-1.8Δₒ"
+    ],
+    "answer": "-1.2Δₒ",
+    "feedback": "6 × (−0.4) + 2 × 0.6 = -1.2Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 6,
+      "hi": 2,
+      "value": -1.2
+    }
+  },
+  {
+    "id": "q043",
+    "skill": 4,
+    "tier": 2,
+    "prompt": "八面體 d9，固定排列。圖中有幾個未成對電子？",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "answer": "1",
+    "feedback": "0 + 0 + 0 + 0 + 1 = 1",
+    "hint": "每個 ↑ 算 1；↑↓ 算 0。同層先單佔。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "check": {
+      "kind": "unpaired",
+      "occ": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    }
+  },
+  {
+    "id": "q044",
+    "skill": 6,
+    "tier": 2,
+    "prompt": "八面體下層 6 個、上層 3 個。LFSE？",
+    "options": [
+      "-0.6Δₒ",
+      "-2.4Δₒ",
+      "-2.0Δₒ",
+      "-1.8Δₒ"
+    ],
+    "answer": "-0.6Δₒ",
+    "feedback": "6 × (−0.4) + 3 × 0.6 = -0.6Δₒ",
+    "hint": "每個下層 −0.4Δₒ，上層 +0.6Δₒ；不計成對能。",
+    "exam": 2,
+    "diagram": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "check": {
+      "kind": "lfse",
+      "lo": 6,
+      "hi": 3,
+      "value": -0.6
+    }
+  },
+  {
+    "id": "q045",
+    "skill": 5,
+    "tier": 1,
+    "prompt": "0 個未成對電子。自旋磁矩約是多少？",
+    "options": [
+      "0.00 μB",
+      "1.73 μB",
+      "2.83 μB",
+      "3.87 μB"
+    ],
+    "answer": "0.00 μB",
+    "feedback": "√[0 × (0 + 2)] = 0.00 μB",
+    "hint": "查表：0→0、1→1.73、2→2.83、3→3.87、4→4.90、5→5.92。",
+    "exam": 2,
+    "check": {
+      "kind": "moment",
+      "n": 0,
+      "value": 0.0
+    }
+  },
+  {
+    "id": "q046",
+    "skill": 5,
+    "tier": 1,
+    "prompt": "1 個未成對電子。自旋磁矩約是多少？",
+    "options": [
+      "1.73 μB",
+      "0.00 μB",
+      "2.83 μB",
+      "3.87 μB"
+    ],
+    "answer": "1.73 μB",
+    "feedback": "√[1 × (1 + 2)] = 1.73 μB",
+    "hint": "查表：0→0、1→1.73、2→2.83、3→3.87、4→4.90、5→5.92。",
+    "exam": 2,
+    "check": {
+      "kind": "moment",
+      "n": 1,
+      "value": 1.7320508075688772
+    }
+  },
+  {
+    "id": "q047",
+    "skill": 5,
+    "tier": 1,
+    "prompt": "2 個未成對電子。自旋磁矩約是多少？",
+    "options": [
+      "2.83 μB",
+      "0.00 μB",
+      "1.73 μB",
+      "3.87 μB"
+    ],
+    "answer": "2.83 μB",
+    "feedback": "√[2 × (2 + 2)] = 2.83 μB",
+    "hint": "查表：0→0、1→1.73、2→2.83、3→3.87、4→4.90、5→5.92。",
+    "exam": 2,
+    "check": {
+      "kind": "moment",
+      "n": 2,
+      "value": 2.8284271247461903
+    }
+  },
+  {
+    "id": "q048",
+    "skill": 5,
+    "tier": 1,
+    "prompt": "3 個未成對電子。自旋磁矩約是多少？",
+    "options": [
+      "3.87 μB",
+      "0.00 μB",
+      "1.73 μB",
+      "2.83 μB"
+    ],
+    "answer": "3.87 μB",
+    "feedback": "√[3 × (3 + 2)] = 3.87 μB",
+    "hint": "查表：0→0、1→1.73、2→2.83、3→3.87、4→4.90、5→5.92。",
+    "exam": 2,
+    "check": {
+      "kind": "moment",
+      "n": 3,
+      "value": 3.872983346207417
+    }
+  },
+  {
+    "id": "q049",
+    "skill": 5,
+    "tier": 1,
+    "prompt": "4 個未成對電子。自旋磁矩約是多少？",
+    "options": [
+      "4.90 μB",
+      "0.00 μB",
+      "1.73 μB",
+      "2.83 μB"
+    ],
+    "answer": "4.90 μB",
+    "feedback": "√[4 × (4 + 2)] = 4.90 μB",
+    "hint": "查表：0→0、1→1.73、2→2.83、3→3.87、4→4.90、5→5.92。",
+    "exam": 2,
+    "check": {
+      "kind": "moment",
+      "n": 4,
+      "value": 4.898979485566356
+    }
+  },
+  {
+    "id": "q050",
+    "skill": 5,
+    "tier": 1,
+    "prompt": "5 個未成對電子。自旋磁矩約是多少？",
+    "options": [
+      "5.92 μB",
+      "0.00 μB",
+      "1.73 μB",
+      "2.83 μB"
+    ],
+    "answer": "5.92 μB",
+    "feedback": "√[5 × (5 + 2)] = 5.92 μB",
+    "hint": "查表：0→0、1→1.73、2→2.83、3→3.87、4→4.90、5→5.92。",
+    "exam": 2,
+    "check": {
+      "kind": "moment",
+      "n": 5,
+      "value": 5.916079783099616
+    }
+  },
+  {
+    "id": "q051",
+    "skill": 7,
+    "tier": 1,
+    "prompt": "單一配體在 +x 軸，σ 強度 100。dz² 的 σ 貢獻？",
+    "options": [
+      "25",
+      "26",
+      "24",
+      "27"
+    ],
+    "answer": "25",
+    "feedback": "1 × 0.25 × 100 = 25",
+    "hint": "此方向 dz² 的 σ 係數是 0.25；能量為教學單位。",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          1,
+          0.25,
+          100
+        ]
+      ]
+    }
+  },
+  {
+    "id": "q052",
+    "skill": 7,
+    "tier": 1,
+    "prompt": "單一配體在 +x 軸，σ 強度 100。dx²−y² 的 σ 貢獻？",
+    "options": [
+      "75",
+      "76",
+      "74",
+      "77"
+    ],
+    "answer": "75",
+    "feedback": "1 × 0.75 × 100 = 75",
+    "hint": "此方向 dx²−y² 的 σ 係數是 0.75；能量為教學單位。",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          1,
+          0.75,
+          100
+        ]
+      ]
+    }
+  },
+  {
+    "id": "q053",
+    "skill": 7,
+    "tier": 1,
+    "prompt": "單一配體在 +x 軸，σ 強度 100。dxy 的 σ 貢獻？",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "2"
+    ],
+    "answer": "0",
+    "feedback": "1 × 0 × 100 = 0",
+    "hint": "此方向 dxy 的 σ 係數是 0；能量為教學單位。",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          1,
+          0,
+          100
+        ]
+      ]
+    }
+  },
+  {
+    "id": "q054",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "trans-M(CO)₄Br₂：Br 在 ±z。dz² 能量？",
+    "options": [
+      "260",
+      "261",
+      "259",
+      "262"
+    ],
+    "answer": "260",
+    "feedback": "4 × 0.25 × (100) + 2 × 1 × (80) = 260",
+    "hint": "教學值：CO σ=100、π=−10；Br σ=80、π=20。係數乘加：4 個 × 0.25 × (100)；2 個 × 1 × (80)",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          4,
+          0.25,
+          100
+        ],
+        [
+          2,
+          1,
+          80
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：CO σ=100、π=−10；Br σ=80、π=20。"
+  },
+  {
+    "id": "q055",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "trans-M(CO)₄Br₂：Br 在 ±z。dx²−y² 能量？",
+    "options": [
+      "300",
+      "301",
+      "299",
+      "302"
+    ],
+    "answer": "300",
+    "feedback": "4 × 0.75 × (100) = 300",
+    "hint": "教學值：CO σ=100、π=−10；Br σ=80、π=20。係數乘加：4 個 × 0.75 × (100)",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          4,
+          0.75,
+          100
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：CO σ=100、π=−10；Br σ=80、π=20。"
+  },
+  {
+    "id": "q056",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "trans-M(CO)₄Br₂：Br 在 ±z。dxy 能量？",
+    "options": [
+      "-40",
+      "-39",
+      "-41",
+      "-38"
+    ],
+    "answer": "-40",
+    "feedback": "4 × 1 × (-10) = -40",
+    "hint": "教學值：CO σ=100、π=−10；Br σ=80、π=20。係數乘加：4 個 × 1 × (-10)",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          4,
+          1,
+          -10
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：CO σ=100、π=−10；Br σ=80、π=20。"
+  },
+  {
+    "id": "q057",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "trans-M(CO)₄Br₂：Br 在 ±z。dxz 能量？",
+    "options": [
+      "20",
+      "21",
+      "19",
+      "22"
+    ],
+    "answer": "20",
+    "feedback": "2 × 1 × (-10) + 2 × 1 × (20) = 20",
+    "hint": "教學值：CO σ=100、π=−10；Br σ=80、π=20。係數乘加：2 個 × 1 × (-10)；2 個 × 1 × (20)",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          2,
+          1,
+          -10
+        ],
+        [
+          2,
+          1,
+          20
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：CO σ=100、π=−10；Br σ=80、π=20。"
+  },
+  {
+    "id": "q058",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "trans-M(CO)₄Br₂：Br 在 ±z。dyz 能量？",
+    "options": [
+      "20",
+      "21",
+      "19",
+      "22"
+    ],
+    "answer": "20",
+    "feedback": "2 × 1 × (-10) + 2 × 1 × (20) = 20",
+    "hint": "教學值：CO σ=100、π=−10；Br σ=80、π=20。係數乘加：2 個 × 1 × (-10)；2 個 × 1 × (20)",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          2,
+          1,
+          -10
+        ],
+        [
+          2,
+          1,
+          20
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：CO σ=100、π=−10；Br σ=80、π=20。"
+  },
+  {
+    "id": "q059",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "MA₄B 雙三角錐，B 在 +z；A 在 −z 及赤道面。dz² 能量？",
+    "options": [
+      "240",
+      "241",
+      "239",
+      "242"
+    ],
+    "answer": "240",
+    "feedback": "1 × 1 × 80 + 3 × 0.25 × 80 + 1 × 1 × 100 = 240",
+    "hint": "A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。查係數：1 個 × 1 × 80；3 個 × 0.25 × 80；1 個 × 1 × 100",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          1,
+          1,
+          80
+        ],
+        [
+          3,
+          0.25,
+          80
+        ],
+        [
+          1,
+          1,
+          100
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。"
+  },
+  {
+    "id": "q060",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "MA₄B 雙三角錐，B 在 +z；A 在 −z 及赤道面。dx²−y² 能量？",
+    "options": [
+      "90",
+      "91",
+      "89",
+      "92"
+    ],
+    "answer": "90",
+    "feedback": "1 × 0.75 × 80 + 2 × 0.1875 × 80 = 90",
+    "hint": "A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。查係數：1 個 × 0.75 × 80；2 個 × 0.1875 × 80",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          1,
+          0.75,
+          80
+        ],
+        [
+          2,
+          0.1875,
+          80
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。"
+  },
+  {
+    "id": "q061",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "MA₄B 雙三角錐，B 在 +z；A 在 −z 及赤道面。dxy 能量？",
+    "options": [
+      "90",
+      "91",
+      "89",
+      "92"
+    ],
+    "answer": "90",
+    "feedback": "2 × 0.5625 × 80 = 90",
+    "hint": "A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。查係數：2 個 × 0.5625 × 80",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          2,
+          0.5625,
+          80
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。"
+  },
+  {
+    "id": "q062",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "MA₄B 雙三角錐，B 在 +z；A 在 −z 及赤道面。dxz 能量？",
+    "options": [
+      "20",
+      "21",
+      "19",
+      "22"
+    ],
+    "answer": "20",
+    "feedback": "1 × 1 × 20 = 20",
+    "hint": "A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。查係數：1 個 × 1 × 20",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          1,
+          1,
+          20
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。"
+  },
+  {
+    "id": "q063",
+    "skill": 7,
+    "tier": 3,
+    "prompt": "MA₄B 雙三角錐，B 在 +z；A 在 −z 及赤道面。dyz 能量？",
+    "options": [
+      "20",
+      "21",
+      "19",
+      "22"
+    ],
+    "answer": "20",
+    "feedback": "1 × 1 × 20 = 20",
+    "hint": "A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。查係數：1 個 × 1 × 20",
+    "exam": 1,
+    "check": {
+      "kind": "aom",
+      "terms": [
+        [
+          1,
+          1,
+          20
+        ]
+      ]
+    },
+    "given": "給定（教學單位）：A 僅 σ=80；B σ=100、π=20。赤道角 0°、120°、240°。"
+  },
+  {
+    "id": "q064",
+    "skill": 8,
+    "tier": 2,
+    "prompt": "理想八面體 Ag²⁺ d9，下層 6、上層 3。JT 判斷？",
+    "options": [
+      "強 JT",
+      "弱 JT 傾向",
+      "無一階 JT",
+      "只由配體電荷決定"
+    ],
+    "answer": "強 JT",
+    "feedback": "t₂g 6 + e_g 3 → 強 JT",
+    "hint": "e_g 有 1 或 3 電子：強；只有 t₂g 不均勻：通常弱。d3、d8、低自旋 d6 無一階 JT。",
+    "exam": 4
+  },
+  {
+    "id": "q065",
+    "skill": 8,
+    "tier": 2,
+    "prompt": "理想八面體 Co²⁺ 高自旋 d7，下層 5、上層 2。JT 判斷？",
+    "options": [
+      "弱 JT 傾向",
+      "強 JT",
+      "無一階 JT",
+      "只由配體電荷決定"
+    ],
+    "answer": "弱 JT 傾向",
+    "feedback": "t₂g 5 + e_g 2 → 弱 JT 傾向",
+    "hint": "e_g 有 1 或 3 電子：強；只有 t₂g 不均勻：通常弱。d3、d8、低自旋 d6 無一階 JT。",
+    "exam": 4
+  },
+  {
+    "id": "q066",
+    "skill": 8,
+    "tier": 2,
+    "prompt": "理想八面體 W³⁺ d3，下層 3、上層 0。JT 判斷？",
+    "options": [
+      "無一階 JT",
+      "強 JT",
+      "弱 JT 傾向",
+      "只由配體電荷決定"
+    ],
+    "answer": "無一階 JT",
+    "feedback": "t₂g 3 + e_g 0 → 無一階 JT",
+    "hint": "e_g 有 1 或 3 電子：強；只有 t₂g 不均勻：通常弱。d3、d8、低自旋 d6 無一階 JT。",
+    "exam": 4
+  },
+  {
+    "id": "q067",
+    "skill": 8,
+    "tier": 2,
+    "prompt": "理想八面體 Fe²⁺ 低自旋 d6，下層 6、上層 0。JT 判斷？",
+    "options": [
+      "無一階 JT",
+      "強 JT",
+      "弱 JT 傾向",
+      "只由配體電荷決定"
+    ],
+    "answer": "無一階 JT",
+    "feedback": "t₂g 6 + e_g 0 → 無一階 JT",
+    "hint": "e_g 有 1 或 3 電子：強；只有 t₂g 不均勻：通常弱。d3、d8、低自旋 d6 無一階 JT。",
+    "exam": 4
+  },
+  {
+    "id": "q068",
+    "skill": 8,
+    "tier": 2,
+    "prompt": "理想八面體 Ni²⁺ d8，下層 6、上層 2。JT 判斷？",
+    "options": [
+      "無一階 JT",
+      "強 JT",
+      "弱 JT 傾向",
+      "只由配體電荷決定"
+    ],
+    "answer": "無一階 JT",
+    "feedback": "t₂g 6 + e_g 2 → 無一階 JT",
+    "hint": "e_g 有 1 或 3 電子：強；只有 t₂g 不均勻：通常弱。d3、d8、低自旋 d6 無一階 JT。",
+    "exam": 6
+  },
+  {
+    "id": "q069",
+    "skill": 8,
+    "tier": 2,
+    "prompt": "理想八面體 Cu²⁺ d9，下層 6、上層 3。JT 判斷？",
+    "options": [
+      "強 JT",
+      "弱 JT 傾向",
+      "無一階 JT",
+      "只由配體電荷決定"
+    ],
+    "answer": "強 JT",
+    "feedback": "t₂g 6 + e_g 3 → 強 JT",
+    "hint": "e_g 有 1 或 3 電子：強；只有 t₂g 不均勻：通常弱。d3、d8、低自旋 d6 無一階 JT。",
+    "exam": 6
+  },
+  {
+    "id": "q070",
+    "skill": 9,
+    "tier": 2,
+    "prompt": "理想八面體：σ=100、π=20。上層 300，下層 80；分裂能？",
+    "options": [
+      "220",
+      "221",
+      "219",
+      "222"
+    ],
+    "answer": "220",
+    "feedback": "300 − (80) = 220",
+    "hint": "教學能量；分裂能就是上層減下層。",
+    "exam": 5,
+    "check": {
+      "kind": "aomgap",
+      "sigma": 100,
+      "pi": 20
+    }
+  },
+  {
+    "id": "q071",
+    "skill": 9,
+    "tier": 2,
+    "prompt": "理想八面體：σ=100、π=0。上層 300，下層 0；分裂能？",
+    "options": [
+      "300",
+      "301",
+      "299",
+      "302"
+    ],
+    "answer": "300",
+    "feedback": "300 − (0) = 300",
+    "hint": "教學能量；分裂能就是上層減下層。",
+    "exam": 5,
+    "check": {
+      "kind": "aomgap",
+      "sigma": 100,
+      "pi": 0
+    }
+  },
+  {
+    "id": "q072",
+    "skill": 9,
+    "tier": 2,
+    "prompt": "理想八面體：σ=100、π=-20。上層 300，下層 -80；分裂能？",
+    "options": [
+      "380",
+      "381",
+      "379",
+      "382"
+    ],
+    "answer": "380",
+    "feedback": "300 − (-80) = 380",
+    "hint": "教學能量；分裂能就是上層減下層。",
+    "exam": 5,
+    "check": {
+      "kind": "aomgap",
+      "sigma": 100,
+      "pi": -20
+    }
+  },
+  {
+    "id": "q073",
+    "skill": 9,
+    "tier": 2,
+    "prompt": "其他條件相同，π 給予作用增強，八面體分裂能通常？",
+    "options": [
+      "減小",
+      "增大",
+      "必定相同",
+      "必定變成零"
+    ],
+    "answer": "減小",
+    "feedback": "下層升高 → 上下層差減小",
+    "hint": "π 給予使 t₂g 升高。",
+    "exam": 5
+  },
+  {
+    "id": "q074",
+    "skill": 9,
+    "tier": 2,
+    "prompt": "其他條件相同，π 接受作用增強，八面體分裂能通常？",
+    "options": [
+      "增大",
+      "減小",
+      "必定相同",
+      "必定變成零"
+    ],
+    "answer": "增大",
+    "feedback": "下層降低 → 上下層差增大",
+    "hint": "π 接受使 t₂g 降低。",
+    "exam": 5
+  },
+  {
+    "id": "q075",
+    "skill": 9,
+    "tier": 2,
+    "prompt": "同一金屬與配體、相近結構，氧化數提高，分裂能通常？",
+    "options": [
+      "增大",
+      "減小",
+      "必定相同",
+      "必定變成零"
+    ],
+    "answer": "增大",
+    "feedback": "較高氧化數 → 通常較大 Δ",
+    "hint": "這是比較趨勢，不是所有結構的絕對定律。",
+    "exam": 5
+  },
+  {
+    "id": "q076",
+    "skill": 9,
+    "tier": 2,
+    "prompt": "同族、同價態、相近配體與構型：3d → 4d → 5d，分裂能通常？",
+    "options": [
+      "增大",
+      "減小",
+      "必定相同",
+      "必定變成零"
+    ],
+    "answer": "增大",
+    "feedback": "Δ(3d) < Δ(4d) < Δ(5d)（通常）",
+    "hint": "比較時其餘條件要相近。",
+    "exam": 5
+  },
+  {
+    "id": "q077",
+    "skill": 9,
+    "tier": 2,
+    "prompt": "同一金屬、價態與八面體構型：H₂O 換成 NH₃，分裂能通常？",
+    "options": [
+      "增大",
+      "減小",
+      "必定相同",
+      "必定變成零"
+    ],
+    "answer": "增大",
+    "feedback": "Δ(NH₃) > Δ(H₂O)",
+    "hint": "場強不能只靠 N、O 的電負度判定。",
+    "exam": 6
+  },
+  {
+    "id": "q078",
+    "skill": 5,
+    "tier": 3,
+    "prompt": "第 3(a)：只做形式計數，μ≈3.9 μB。八面體可能的 d 組態？",
+    "options": [
+      "d3 或高自旋 d7",
+      "只有 d3",
+      "只有 d7",
+      "d4 或 d6"
+    ],
+    "answer": "d3 或高自旋 d7",
+    "feedback": "3.9 ≈ √[3 × 5] → d3 或高自旋 d7",
+    "hint": "磁矩給單電子數，不會唯一指定 d 電子數。",
+    "exam": 3
+  },
+  {
+    "id": "q079",
+    "skill": 1,
+    "tier": 3,
+    "prompt": "第 3(a)：[M(NO₃)₆]²⁻，M 屬 4d。若容許高自旋 d7，形式候選？",
+    "options": [
+      "Tc 或 Ag",
+      "只有 Tc",
+      "Nb 或 Rh",
+      "Mo 或 Ru"
+    ],
+    "answer": "Tc 或 Ag",
+    "feedback": "氧化數 +4；3+4=7（Tc），7+4=11（Ag）",
+    "hint": "每個 NO₃⁻ 是 −1；這是形式候選，不保證實際穩定存在。",
+    "exam": 3
+  },
+  {
+    "id": "q080",
+    "skill": 1,
+    "tier": 3,
+    "prompt": "第 3(b)：[M(H₂O)₆]²⁺，4d 金屬、3 個單電子。容許高自旋時的形式候選？",
+    "options": [
+      "Nb 或 Rh",
+      "只有 Nb",
+      "Tc 或 Ag",
+      "Mo 或 Ru"
+    ],
+    "answer": "Nb 或 Rh",
+    "feedback": "3+2=5（Nb）；7+2=9（Rh）",
+    "hint": "d3 或高自旋 d7；若另指定低自旋，才選 Nb。",
+    "exam": 3
+  },
+  {
+    "id": "q081",
+    "skill": 1,
+    "tier": 3,
+    "prompt": "第 3(c)：四面體 [MCl₄]²⁻，4d 金屬、高自旋、4 個單電子。形式候選？",
+    "options": [
+      "Mo 或 Ru",
+      "Tc 或 Ag",
+      "Nb 或 Rh",
+      "只有 Mo"
+    ],
+    "answer": "Mo 或 Ru",
+    "feedback": "4+2=6（Mo）；6+2=8（Ru）",
+    "hint": "氧化數 +2；4 個單電子對應 d4 或 d6。",
+    "exam": 3
+  },
+  {
+    "id": "q082",
+    "skill": 8,
+    "tier": 3,
+    "prompt": "第 6(a)：八面體 Ni²⁺ 與 Cu²⁺，誰有強 JT？",
+    "options": [
+      "Cu²⁺",
+      "Ni²⁺",
+      "兩者都有",
+      "兩者都沒有"
+    ],
+    "answer": "Cu²⁺",
+    "feedback": "Ni：e_g 2（1+1）；Cu：e_g 3（2+1）→ Cu 強 JT",
+    "hint": "比較上層兩格的占據是否不均。",
+    "exam": 6
+  },
+  {
+    "id": "q083",
+    "skill": 4,
+    "tier": 2,
+    "prompt": "八面體 d4，高自旋。電子應如何分配？",
+    "options": [
+      "下層 3、上層 1",
+      "下層 0、上層 4",
+      "下層 1、上層 3",
+      "下層 2、上層 2"
+    ],
+    "answer": "下層 3、上層 1",
+    "feedback": "3 + 1 = 4；下層 3、上層 1",
+    "hint": "同層先單佔；高自旋優先分開，低自旋優先在下層成對。",
+    "exam": 2,
+    "check": {
+      "kind": "allocation",
+      "d": 4,
+      "spin": "高自旋",
+      "lo": 3,
+      "hi": 1
+    }
+  },
+  {
+    "id": "q084",
+    "skill": 4,
+    "tier": 2,
+    "prompt": "八面體 d5，低自旋。電子應如何分配？",
+    "options": [
+      "下層 5、上層 0",
+      "下層 1、上層 4",
+      "下層 2、上層 3",
+      "下層 3、上層 2"
+    ],
+    "answer": "下層 5、上層 0",
+    "feedback": "5 + 0 = 5；下層 5、上層 0",
+    "hint": "同層先單佔；高自旋優先分開，低自旋優先在下層成對。",
+    "exam": 2,
+    "check": {
+      "kind": "allocation",
+      "d": 5,
+      "spin": "低自旋",
+      "lo": 5,
+      "hi": 0
+    }
+  },
+  {
+    "id": "q085",
+    "skill": 4,
+    "tier": 2,
+    "prompt": "八面體 d6，高自旋。電子應如何分配？",
+    "options": [
+      "下層 4、上層 2",
+      "下層 2、上層 4",
+      "下層 3、上層 3",
+      "下層 5、上層 1"
+    ],
+    "answer": "下層 4、上層 2",
+    "feedback": "4 + 2 = 6；下層 4、上層 2",
+    "hint": "同層先單佔；高自旋優先分開，低自旋優先在下層成對。",
+    "exam": 2,
+    "check": {
+      "kind": "allocation",
+      "d": 6,
+      "spin": "高自旋",
+      "lo": 4,
+      "hi": 2
+    }
+  },
+  {
+    "id": "q086",
+    "skill": 4,
+    "tier": 2,
+    "prompt": "八面體 d6，低自旋。電子應如何分配？",
+    "options": [
+      "下層 6、上層 0",
+      "下層 2、上層 4",
+      "下層 3、上層 3",
+      "下層 4、上層 2"
+    ],
+    "answer": "下層 6、上層 0",
+    "feedback": "6 + 0 = 6；下層 6、上層 0",
+    "hint": "同層先單佔；高自旋優先分開，低自旋優先在下層成對。",
+    "exam": 2,
+    "check": {
+      "kind": "allocation",
+      "d": 6,
+      "spin": "低自旋",
+      "lo": 6,
+      "hi": 0
+    }
+  }
+]</script><script>
+'use strict';
+const BANK=JSON.parse(document.getElementById('bank').textContent);
+const SKILLS=['氧化數','d 電子數','能階','強弱場','電子填格','磁矩','LFSE','AOM','JT 效應','分裂能比較'];
+const KEY='coordination-room-v1';const $=id=>document.getElementById(id);const valid=new Set(BANK.map(q=>q.id));
+let record={mastered:[],wrong:[],attempts:0};let storageOK=true;
+try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&Array.isArray(x.mastered)&&Array.isArray(x.wrong)){record={mastered:[...new Set(x.mastered.filter(id=>valid.has(id)))],wrong:[...new Set(x.wrong.filter(id=>valid.has(id)))],attempts:Number.isFinite(x.attempts)?x.attempts:0}}}catch(e){storageOK=false}
+let skill=0,mode='learn',queue=[],index=0,current=null,answered=false,hinted=false,roundCorrect=0;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(record))}catch(e){storageOK=false}storageLabel()}
+function storageLabel(){$('save-status').textContent=storageOK?'進度儲存在這個瀏覽器':'本機儲存不可用；本次仍可練習'}
+function stats(){
+ $('overall').innerHTML=`${record.mastered.length}<small> / ${BANK.length} 題獨立答對</small>`;$('overallbar').value=record.mastered.length;$('overallbar').max=BANK.length;$('wrongcount').textContent=record.wrong.length;
+ $('skills').replaceChildren();
+ [-1,...SKILLS.map((_,i)=>i)].forEach(s=>{const total=BANK.filter(q=>s<0||q.skill===s).length;const done=BANK.filter(q=>(s<0||q.skill===s)&&record.mastered.includes(q.id)).length;const b=document.createElement('button');b.className='skill'+(skill===s?' active':'');b.setAttribute('aria-pressed',skill===s?'true':'false');const name=s<0?'全部技能':`${String(s+1).padStart(2,'0')} ${SKILLS[s]}`;const state=done===total?'本輪掌握':done>=total/2?'已過半':done?'練習中':'尚未開始';b.innerHTML=`<span>${name}<small>${state}</small></span><span class="count">${done}/${total}</span>`;b.onclick=()=>{skill=s;start()};$('skills').append(b)})
+ $('learn').classList.toggle('active',mode==='learn');$('review').classList.toggle('active',mode==='review');$('learn').setAttribute('aria-pressed',mode==='learn');$('review').setAttribute('aria-pressed',mode==='review');
+}
+function pool(){return BANK.filter(q=>(skill<0||q.skill===skill)&&(!$('tier').value||$('tier').value==='0'||q.tier===+$('tier').value)&&($('exam').value==='0'||q.exam===+$('exam').value)&&(mode!=='review'||record.wrong.includes(q.id)))}
+function start(){queue=pool().slice().sort((a,b)=>a.tier-b.tier||a.id.localeCompare(b.id));index=0;roundCorrect=0;stats();render()}
+function shuffled(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function render(){
+ answered=false;hinted=false;current=queue[index];$('question').hidden=!current;$('empty').hidden=!!current;
+ if(!current){const pending=pool().filter(q=>record.wrong.includes(q.id)).length;$('emptytitle').textContent=queue.length?'這一輪完成了。':mode==='review'?'目前沒有符合條件的錯題。':'這個組合沒有題目。';$('emptytext').textContent=queue.length?`本輪 ${roundCorrect} / ${queue.length} 題不看提示答對。${pending?'還有 '+pending+' 題可重練。':'可以休息，或換下一個技能。'}`:'可換技能、放寬篩選，或回到全部題目。';$('again').hidden=!pool().length;$('emptytitle').focus({preventScroll:true});return}
+ $('skillmeta').textContent=`${SKILLS[current.skill]} · ${['','入門','熟練','應用'][current.tier]} · 第 ${current.exam} 大題`;$('position').textContent=`${index+1} / ${queue.length}`;$('prompt').textContent=current.prompt;$('feedback').hidden=true;$('feedback').textContent='';$('hint').hidden=true;$('hint').textContent=current.hint;$('hintbutton').setAttribute('aria-expanded','false');$('next').disabled=true;$('next').textContent=index===queue.length-1?'看本輪結果 →':'下一題 →';
+ $('given').hidden=!current.given;$('given').textContent=current.given||'';$('diagram').hidden=!current.diagram;if(current.diagram){const row=(label,occ)=>`<div class="row"><label>${label}</label>${occ.map(n=>`<span class="orb" aria-label="${n} 個電子">${['·','↑','↑↓'][n]}</span>`).join('')}</div>`;$('diagram').innerHTML=row('上 e_g',current.diagram.slice(3))+row('下 t₂g',current.diagram.slice(0,3))}
+ $('choices').replaceChildren();shuffled(current.options).forEach((o,i)=>{const b=document.createElement('button');b.className='choice';b.dataset.value=o;const k=document.createElement('span');k.className='key';k.textContent=i+1;const text=document.createElement('span');text.textContent=o;b.append(k,text);b.onclick=()=>answer(o,b);$('choices').append(b)});$('prompt').focus({preventScroll:true})
+}
+function answer(value,button){if(answered||!current)return;answered=true;record.attempts++;const ok=value===current.answer;const independent=ok&&!hinted;
+ if(independent){roundCorrect++;if(!record.mastered.includes(current.id))record.mastered.push(current.id);record.wrong=record.wrong.filter(id=>id!==current.id)}
+ else if(!ok){record.mastered=record.mastered.filter(id=>id!==current.id);if(!record.wrong.includes(current.id))record.wrong.push(current.id)}
+ for(const b of $('choices').children){b.disabled=true;if(b.dataset.value===current.answer){b.classList.add('correct');const m=document.createElement('span');m.className='mark';m.textContent='✓ 正解';b.append(m)}else if(b===button){b.classList.add('wrong');const m=document.createElement('span');m.className='mark';m.textContent='×';b.append(m)}}
+ $('feedback').hidden=false;$('feedback').className='feedback'+(!ok?' bad':'');const strong=document.createElement('strong');strong.textContent=independent?'答對了。':ok?'提示完成。下次試著自己答。':'先記住這一步，已加入錯題。';const line=document.createElement('div');line.textContent=current.feedback;$('feedback').replaceChildren(strong,line);$('next').disabled=false;save();stats();$('next').focus({preventScroll:true})
+}
+function hint(){if(!current)return;const open=$('hint').hidden;$('hint').hidden=!open;$('hintbutton').setAttribute('aria-expanded',String(open));if(open&&!answered)hinted=true}
+$('hintbutton').onclick=hint;$('next').onclick=()=>{if(!answered)return;index++;render()};$('learn').onclick=()=>{mode='learn';start()};$('review').onclick=()=>{mode='review';skill=-1;$('tier').value='0';$('exam').value='0';start()};$('tier').onchange=start;$('exam').onchange=()=>{skill=-1;start()};$('again').onclick=start;$('all').onclick=()=>{mode='learn';skill=-1;$('tier').value='0';$('exam').value='0';start()};
+$('reset').onclick=()=>{$('reset-confirm').hidden=false;$('cancel-reset').focus()};$('cancel-reset').onclick=()=>{$('reset-confirm').hidden=true;$('reset').focus()};$('confirm-reset').onclick=()=>{record={mastered:[],wrong:[],attempts:0};save();$('reset-confirm').hidden=true;start()};
+document.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||['SELECT','INPUT','TEXTAREA'].includes(e.target.tagName)||!$('reset-confirm').hidden)return;const key=e.key.toLowerCase();if(/^[1-4]$/.test(key)&&current&&!answered){e.preventDefault();$('choices').children[+key-1].click()}else if(key==='h'&&current){e.preventDefault();hint()}else if(key==='n'&&current&&answered){e.preventDefault();$('next').click()}});
+storageLabel();start();
+</script></body></html>
